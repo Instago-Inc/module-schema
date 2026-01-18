@@ -1,0 +1,16 @@
+{
+  "name": "@instago/schema",
+  "version": "1.0.1",
+  "description": "Module schema",
+  "main": "index.js",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": [
+    "instago",
+    "schema"
+  ],
+  "files": [
+    "index.js",
+    "ReadMe.MD",
+    "LICENSE"
+  ]
+}
